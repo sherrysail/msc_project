@@ -1,0 +1,5 @@
+Model,Layers,Conv Layers,Dense Layers,Trainable Params,Non-trainable Params,Total Params,Optimizer Params,Approx Size (MB),Approx Size incl. Opt (MB),Input Shape
+MobileNetV3-L,190,62,1,2485428,514768,3000196,4970856,12.0,31.88,"(None, 224, 224, 3)"
+EfficientNetB0,241,81,1,3084256,970439,4054695,6168512,16.22,40.89,"(None, 224, 224, 3)"
+DenseNet121,430,120,1,2893764,4147840,7041604,5787528,28.17,51.32,"(None, 224, 224, 3)"
+ResNet50,178,53,1,17221636,6374272,23595908,34443272,94.38,232.16,"(None, 224, 224, 3)"

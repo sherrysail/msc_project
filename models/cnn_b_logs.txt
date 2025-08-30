@@ -1,0 +1,157 @@
+Epoch 1/50
+81/81 ━━━━━━━━━━━━━━━━━━━━ 0s 109ms/step - accuracy: 0.4501 - loss: 1.2356
+Epoch 1: val_accuracy improved from -inf to 0.64460, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 23s 166ms/step - accuracy: 0.4508 - loss: 1.2343 - val_accuracy: 0.6446 - val_loss: 0.8672 - learning_rate: 0.0010
+Epoch 2/50
+81/81 ━━━━━━━━━━━━━━━━━━━━ 0s 23ms/step - accuracy: 0.6062 - loss: 0.8868
+Epoch 2: val_accuracy improved from 0.64460 to 0.70732, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 25ms/step - accuracy: 0.6066 - loss: 0.8863 - val_accuracy: 0.7073 - val_loss: 0.7037 - learning_rate: 0.0010
+Epoch 3/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.6775 - loss: 0.7078
+Epoch 3: val_accuracy improved from 0.70732 to 0.76655, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.6780 - loss: 0.7073 - val_accuracy: 0.7666 - val_loss: 0.6305 - learning_rate: 0.0010
+Epoch 4/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.7384 - loss: 0.6109
+Epoch 4: val_accuracy did not improve from 0.76655
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.7383 - loss: 0.6107 - val_accuracy: 0.7491 - val_loss: 0.6231 - learning_rate: 0.0010
+Epoch 5/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.7821 - loss: 0.5171
+Epoch 5: val_accuracy improved from 0.76655 to 0.78397, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.7820 - loss: 0.5172 - val_accuracy: 0.7840 - val_loss: 0.5327 - learning_rate: 0.0010
+Epoch 6/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.8128 - loss: 0.4551
+Epoch 6: val_accuracy improved from 0.78397 to 0.86063, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.8130 - loss: 0.4549 - val_accuracy: 0.8606 - val_loss: 0.4672 - learning_rate: 0.0010
+Epoch 7/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.8293 - loss: 0.3822
+Epoch 7: val_accuracy improved from 0.86063 to 0.86411, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.8295 - loss: 0.3825 - val_accuracy: 0.8641 - val_loss: 0.4097 - learning_rate: 0.0010
+Epoch 8/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.8824 - loss: 0.3301
+Epoch 8: val_accuracy improved from 0.86411 to 0.87456, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.8822 - loss: 0.3300 - val_accuracy: 0.8746 - val_loss: 0.3631 - learning_rate: 0.0010
+Epoch 9/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.8898 - loss: 0.2818
+Epoch 9: val_accuracy improved from 0.87456 to 0.89895, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.8900 - loss: 0.2814 - val_accuracy: 0.8990 - val_loss: 0.3564 - learning_rate: 0.0010
+Epoch 10/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9106 - loss: 0.2387
+Epoch 10: val_accuracy improved from 0.89895 to 0.90244, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.9104 - loss: 0.2391 - val_accuracy: 0.9024 - val_loss: 0.3703 - learning_rate: 0.0010
+Epoch 11/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9095 - loss: 0.2417
+Epoch 11: val_accuracy improved from 0.90244 to 0.91289, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.9095 - loss: 0.2414 - val_accuracy: 0.9129 - val_loss: 0.3466 - learning_rate: 0.0010
+Epoch 12/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9225 - loss: 0.1919
+Epoch 12: val_accuracy improved from 0.91289 to 0.91638, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 25ms/step - accuracy: 0.9227 - loss: 0.1919 - val_accuracy: 0.9164 - val_loss: 0.3137 - learning_rate: 0.0010
+Epoch 13/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9510 - loss: 0.1508
+Epoch 13: val_accuracy improved from 0.91638 to 0.92334, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.9505 - loss: 0.1514 - val_accuracy: 0.9233 - val_loss: 0.3202 - learning_rate: 0.0010
+Epoch 14/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9378 - loss: 0.1740
+Epoch 14: val_accuracy did not improve from 0.92334
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9379 - loss: 0.1736 - val_accuracy: 0.8815 - val_loss: 0.3611 - learning_rate: 0.0010
+Epoch 15/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9499 - loss: 0.1471
+Epoch 15: val_accuracy did not improve from 0.92334
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9497 - loss: 0.1473 - val_accuracy: 0.9233 - val_loss: 0.3627 - learning_rate: 0.0010
+Epoch 16/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9572 - loss: 0.1247
+Epoch 16: val_accuracy improved from 0.92334 to 0.92683, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+
+Epoch 16: ReduceLROnPlateau reducing learning rate to 0.0005000000237487257.
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.9570 - loss: 0.1251 - val_accuracy: 0.9268 - val_loss: 0.3391 - learning_rate: 0.0010
+Epoch 17/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9572 - loss: 0.1224
+Epoch 17: val_accuracy improved from 0.92683 to 0.93728, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.9573 - loss: 0.1218 - val_accuracy: 0.9373 - val_loss: 0.3212 - learning_rate: 5.0000e-04
+Epoch 18/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9703 - loss: 0.0807
+Epoch 18: val_accuracy did not improve from 0.93728
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9704 - loss: 0.0807 - val_accuracy: 0.9303 - val_loss: 0.3412 - learning_rate: 5.0000e-04
+Epoch 19/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9741 - loss: 0.0687
+Epoch 19: val_accuracy did not improve from 0.93728
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9740 - loss: 0.0690 - val_accuracy: 0.9303 - val_loss: 0.3618 - learning_rate: 5.0000e-04
+Epoch 20/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9668 - loss: 0.0866
+Epoch 20: val_accuracy did not improve from 0.93728
+
+Epoch 20: ReduceLROnPlateau reducing learning rate to 0.0002500000118743628.
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9669 - loss: 0.0862 - val_accuracy: 0.9373 - val_loss: 0.4168 - learning_rate: 5.0000e-04
+Epoch 21/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9723 - loss: 0.0676
+Epoch 21: val_accuracy improved from 0.93728 to 0.94077, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.9724 - loss: 0.0674 - val_accuracy: 0.9408 - val_loss: 0.3811 - learning_rate: 2.5000e-04
+Epoch 22/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9714 - loss: 0.0652
+Epoch 22: val_accuracy did not improve from 0.94077
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.9717 - loss: 0.0648 - val_accuracy: 0.9268 - val_loss: 0.4181 - learning_rate: 2.5000e-04
+Epoch 23/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9849 - loss: 0.0433
+Epoch 23: val_accuracy did not improve from 0.94077
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9848 - loss: 0.0436 - val_accuracy: 0.9303 - val_loss: 0.4284 - learning_rate: 2.5000e-04
+Epoch 24/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9840 - loss: 0.0429
+Epoch 24: val_accuracy did not improve from 0.94077
+
+Epoch 24: ReduceLROnPlateau reducing learning rate to 0.0001250000059371814.
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9839 - loss: 0.0432 - val_accuracy: 0.9373 - val_loss: 0.3690 - learning_rate: 2.5000e-04
+Epoch 25/50
+81/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9805 - loss: 0.0521
+Epoch 25: val_accuracy did not improve from 0.94077
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9806 - loss: 0.0520 - val_accuracy: 0.9373 - val_loss: 0.4136 - learning_rate: 1.2500e-04
+Epoch 26/50
+81/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9831 - loss: 0.0430
+Epoch 26: val_accuracy did not improve from 0.94077
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9831 - loss: 0.0430 - val_accuracy: 0.9373 - val_loss: 0.4045 - learning_rate: 1.2500e-04
+Epoch 27/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9867 - loss: 0.0430
+Epoch 27: val_accuracy did not improve from 0.94077
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9866 - loss: 0.0431 - val_accuracy: 0.9408 - val_loss: 0.4038 - learning_rate: 1.2500e-04
+Epoch 28/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9863 - loss: 0.0406
+Epoch 28: val_accuracy improved from 0.94077 to 0.94425, saving model to /content/drive/MyDrive/brain_cnn_runs/cnn_B.keras
+
+Epoch 28: ReduceLROnPlateau reducing learning rate to 6.25000029685907e-05.
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 24ms/step - accuracy: 0.9863 - loss: 0.0405 - val_accuracy: 0.9443 - val_loss: 0.3893 - learning_rate: 1.2500e-04
+Epoch 29/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9869 - loss: 0.0378
+Epoch 29: val_accuracy did not improve from 0.94425
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9869 - loss: 0.0377 - val_accuracy: 0.9408 - val_loss: 0.4015 - learning_rate: 6.2500e-05
+Epoch 30/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9882 - loss: 0.0376
+Epoch 30: val_accuracy did not improve from 0.94425
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9883 - loss: 0.0375 - val_accuracy: 0.9443 - val_loss: 0.4281 - learning_rate: 6.2500e-05
+Epoch 31/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9867 - loss: 0.0380
+Epoch 31: val_accuracy did not improve from 0.94425
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9866 - loss: 0.0381 - val_accuracy: 0.9338 - val_loss: 0.4244 - learning_rate: 6.2500e-05
+Epoch 32/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9832 - loss: 0.0395
+Epoch 32: val_accuracy did not improve from 0.94425
+
+Epoch 32: ReduceLROnPlateau reducing learning rate to 3.125000148429535e-05.
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9832 - loss: 0.0395 - val_accuracy: 0.9408 - val_loss: 0.4211 - learning_rate: 6.2500e-05
+Epoch 33/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9866 - loss: 0.0374
+Epoch 33: val_accuracy did not improve from 0.94425
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9866 - loss: 0.0373 - val_accuracy: 0.9338 - val_loss: 0.4342 - learning_rate: 3.1250e-05
+Epoch 34/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9893 - loss: 0.0362
+Epoch 34: val_accuracy did not improve from 0.94425
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9893 - loss: 0.0361 - val_accuracy: 0.9443 - val_loss: 0.4282 - learning_rate: 3.1250e-05
+Epoch 35/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9898 - loss: 0.0286
+Epoch 35: val_accuracy did not improve from 0.94425
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9898 - loss: 0.0288 - val_accuracy: 0.9338 - val_loss: 0.4417 - learning_rate: 3.1250e-05
+Epoch 36/50
+79/81 ━━━━━━━━━━━━━━━━━━━━ 0s 22ms/step - accuracy: 0.9876 - loss: 0.0347
+Epoch 36: val_accuracy did not improve from 0.94425
+
+Epoch 36: ReduceLROnPlateau reducing learning rate to 1.5625000742147677e-05.
+81/81 ━━━━━━━━━━━━━━━━━━━━ 2s 23ms/step - accuracy: 0.9875 - loss: 0.0349 - val_accuracy: 0.9408 - val_loss: 0.4379 - learning_rate: 3.1250e-05
+⏱️ CNN-B runtime (s): 90.38389587402344

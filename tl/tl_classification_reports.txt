@@ -1,0 +1,51 @@
+
+=== EfficientNetB0: Classification Report ===
+                  precision    recall  f1-score   support
+
+    glioma_tumor     0.8636    0.1900    0.3115       100
+meningioma_tumor     0.6454    0.7913    0.7109       115
+        no_tumor     0.6603    0.9810    0.7893       105
+ pituitary_tumor     0.8533    0.8649    0.8591        74
+
+        accuracy                         0.7030       394
+       macro avg     0.7557    0.7068    0.6677       394
+    weighted avg     0.7438    0.7030    0.6582       394
+
+
+=== DenseNet121: Classification Report ===
+                  precision    recall  f1-score   support
+
+    glioma_tumor     0.9630    0.2600    0.4094       100
+meningioma_tumor     0.7241    0.9130    0.8077       115
+        no_tumor     0.6561    0.9810    0.7863       105
+ pituitary_tumor     0.8769    0.7703    0.8201        74
+
+        accuracy                         0.7386       394
+       macro avg     0.8050    0.7311    0.7059       394
+    weighted avg     0.7953    0.7386    0.7032       394
+
+
+=== ResNet50: Classification Report ===
+                  precision    recall  f1-score   support
+
+    glioma_tumor     0.9615    0.2500    0.3968       100
+meningioma_tumor     0.6788    0.9739    0.8000       115
+        no_tumor     0.7394    1.0000    0.8502       105
+ pituitary_tumor     0.9836    0.8108    0.8889        74
+
+        accuracy                         0.7665       394
+       macro avg     0.8408    0.7587    0.7340       394
+    weighted avg     0.8240    0.7665    0.7277       394
+
+
+=== MobileNetV3-L: Classification Report ===
+                  precision    recall  f1-score   support
+
+    glioma_tumor     0.7436    0.2900    0.4173       100
+meningioma_tumor     0.6869    0.5913    0.6355       115
+        no_tumor     0.5897    0.8762    0.7050       105
+ pituitary_tumor     0.6100    0.8243    0.7011        74
+
+        accuracy                         0.6345       394
+       macro avg     0.6576    0.6455    0.6147       394
+    weighted avg     0.6609    0.6345    0.6110       394

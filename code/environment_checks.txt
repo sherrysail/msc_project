@@ -1,0 +1,9 @@
+Available devices:
+ - PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')
+ - PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')
+Using GPU: /device:GPU:0
+Python : 3.12.11 (main, Jun  4 2025, 08:56:18) [GCC 11.4.0]
+TensorFlow : 2.19.0
+NumPy : 2.0.2
+Pandas : 2.2.2
+OpenCV : 4.12.0

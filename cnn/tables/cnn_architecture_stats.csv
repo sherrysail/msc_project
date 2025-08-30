@@ -1,0 +1,4 @@
+Model,Layers,Conv Layers,Dense Layers,Trainable Params,Non-trainable Params,Total Params,Optimizer Params,Approx Size (MB),Approx Size incl. Opt (MB),Input Shape
+CNN-C,24,6,2,641092,1344,642436,1282184,2.57,7.7,"(None, 150, 150, 3)"
+CNN-B,17,4,2,709764,0,709764,1419528,2.84,8.52,"(None, 150, 150, 3)"
+CNN-A,18,4,2,1448164,0,1448164,2896328,5.79,17.38,"(None, 150, 150, 3)"

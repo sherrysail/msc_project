@@ -1,0 +1,6 @@
+Model,Infer(ms/img)
+CNN-B,2.42
+MobileNetV3-L,3.07
+EfficientNetB0,3.88
+ResNet50,4.88
+DenseNet121,4.96

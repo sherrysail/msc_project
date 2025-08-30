@@ -1,0 +1,4 @@
+Model,Params,Trainable,NonTrainable,Size(MB),WeightsMem(MB)
+CNN-C,642436,641092,1344,7.44,2.45
+CNN-B,709764,709764,0,8.19,2.71
+CNN-A,1448164,1448164,0,16.65,5.52
